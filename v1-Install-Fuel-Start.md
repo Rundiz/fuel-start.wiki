@@ -6,7 +6,7 @@ To install Fuel Start, please follow instruction.
 2. Extract files to location you want. Example /var/www/
 3. Create database. Example database name **fuelstart**
 4. Import **fuelstart db.sql** into your MySQL server.
-5. Open database config file in /fuel/app/config/<development OR production up to your config>/db.php
+5. Open database config file in /fuel/app/config/``<development OR production up to your config>``/db.php
 6. Change your database configuration including **database** to your created database name.
 
 Start browsing. 
