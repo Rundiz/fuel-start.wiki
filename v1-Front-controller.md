@@ -18,7 +18,7 @@ class Controller_Homepage extends \Controller_BaseController
 }
 ```
 
-From the example above. the view of this controller->method is in public/themes/<theme_name>/front/templates/home/home_v.php
+From the example above. the view of this controller->method is in public/themes/``<theme_name>``/front/templates/home/home_v.php
 
 The $output variable is for easily to understand that it will be work with views, or theme and $data will be use with data base actions (insert/update/delete/select).
 
