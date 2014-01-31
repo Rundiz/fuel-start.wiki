@@ -23,10 +23,12 @@ From the example above. the view of this controller->method is in public/themes/
 The $output variable is for easily to understand that it will be work with views, or theme and $data will be use with data base actions (insert/update/delete/select).
 
 ``generateTitle`` method is for generate that page name with site name
-``generateTitle($title, $name_position = 'last');``
-$title is title name of current page
 
-$name_position can be 'first' or 'last'
+``generateTitle($title, $name_position = 'last');``
+
+``$title`` is title name of current page
+
+``$name_position`` can be 'first' or 'last'
 
 Example:
 ```php
