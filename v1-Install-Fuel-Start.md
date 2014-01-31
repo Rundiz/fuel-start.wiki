@@ -9,4 +9,12 @@ To install Fuel Start, please follow instruction.
 5. Open database config file in /fuel/app/config/<development OR production up to your config>/db.php
 6. Change your database configuration including **database** to your created database name.
 
-Start browsing. If you see no error after try to login then you are ready to start coding.
+Start browsing. 
+
+Go to login page with this info.
+
+Username: admin<br>
+Password: pass
+
+
+If you see no error after try to login then you are ready to start coding.
