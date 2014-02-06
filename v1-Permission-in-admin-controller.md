@@ -1,4 +1,4 @@
-To controll permission in admin controller, there are 2 method to do this. One is for controller in /fuel/app/classes/controller (**core controller**) and Two is for Modules/classes/controller (**module controller**)
+To controll permission in admin controller, there are 2 method to do this. One is for controller in /fuel/app/classes/controller (**core controller**) and Two is for Modules/``<module name>``/classes/controller (**module controller**)
 
 ## Core controller
 You have to specify ``_define_permission`` in the admin controller you created.
