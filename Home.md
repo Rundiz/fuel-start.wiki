@@ -9,3 +9,4 @@
 
 ### Fuel Start 1.5.x
 * [Works with multi-site enabled](https://github.com/OkveeNet/fuel-start/wiki/v1.5-Multi-site-coding)
+* [Set and check permissions](https://github.com/OkveeNet/fuel-start/wiki/v1.5-Permission-in-admin-controller)
