@@ -1,6 +1,9 @@
 Admin controller use theme layout just like frontend controller.
 
-The page content theme file will be call and put into webpage theme file.
+'**The content template**' theme file will be call and put into '**the page template**'.
+
+![](https://github.com/OkveeNet/fuel-start/raw/gh-pages/images/the-page-template-and-content-template.jpg)
+_The blue area is 'the page template' which is whole page template. It is start from doctype until ``</html>``_
 
 To do this you have to extend controller to \Controller_AdminController
 
