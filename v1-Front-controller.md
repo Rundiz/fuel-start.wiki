@@ -1,7 +1,7 @@
 Fuel Start use 2 level template layout. First one is '**the page template**' and second is '**the content template**'.
 
 ![](https://github.com/OkveeNet/fuel-start/raw/gh-pages/images/the-page-template-and-content-template.jpg)
-The blue area is 'the page template' which is whole page template. It is start from doctype until ``</html>``
+_The blue area is 'the page template' which is whole page template. It is start from doctype until ``</html>``_
 
 'The content template' will be put into webpage layout (the page template) with generatePage() method.
 
