@@ -1,6 +1,9 @@
-Fuel Start use 2 level template layout. First one is the whole webpage layout and second is content page layout.
+Fuel Start use 2 level template layout. First one is '**the page template**' and second is '**the content template**'.
 
-The content page layout will be put into webpage layout with generatePage() method.
+![](https://github.com/OkveeNet/fuel-start/raw/gh-pages/images/the-page-template-and-content-template.jpg)
+The blue area is 'the page template' which is whole page template. It is start from doctype until ``</html>``
+
+'The content template' will be put into webpage layout (the page template) with generatePage() method.
 
 To do this, you must extend frontend controller to \Controller_BaseController.
 
