@@ -14,3 +14,4 @@
 
 #### 1.5.8
 * [DB helper](https://github.com/OkveeNet/fuel-start/wiki/v1.5.8-DB-helper)
+* [Fs CLI for generate module](https://github.com/OkveeNet/fuel-start/wiki/v1.5.8-Fs-CLI-for-generate-module)
